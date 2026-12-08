@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use TidalDisruptionLRD, please cite the software release you used with its version-specific Zenodo DOI."
+type: software
+title: "TidalDisruptionLRD: Stellar transient rate calculations for Little Red Dots"
+authors:
+  - family-names: Tran
+    given-names: Vinh
+  - family-names: Shen
+    given-names: Xuejian
+abstract: >-
+  TidalDisruptionLRD computes stellar tidal disruption rates and the formation
+  rates of quasi-periodic eruption systems in Little Red Dots. It models stellar
+  diffusion into the loss cone around a massive black hole and integrates the
+  resulting event rates over host populations. The repository includes the Python
+  implementation, observational comparison tables, precomputed rate grids, and
+  Jupyter notebooks for comparing black hole and stellar mass relations and
+  calculating event rates per square degree.
+repository-code: "https://github.com/vinh-qtran/TidalDisruptionLRD"
+license: MIT
+keywords:
+  - Little Red Dots
+  - tidal disruption events
+  - quasi-periodic eruptions
+  - massive black holes
+  - stellar dynamics
+references:
+  - type: unpublished
+    title: "Weighing Little Red Dots with Transient Events"
+    authors:
+      - family-names: Tran
+        given-names: Vinh
+      - family-names: Shen
+        given-names: Xuejian
+      - family-names: Zier
+        given-names: Oliver
+      - family-names: de Graaff
+        given-names: Anna
+      - family-names: Naidu
+        given-names: Rohan P.
+      - family-names: Vogelsberger
+        given-names: Mark
+    year: 2026
+    doi: "10.48550/arXiv.2609.00113"
+    url: "https://arxiv.org/pdf/2609.00113"
